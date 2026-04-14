@@ -1,0 +1,6 @@
+0,1,2,3,4,5,6,7,8,9,10,11,12,13,true_label,predicted_label,predicted_probability
+25,Private,226802,11th,7,Never-married,Machine-op-inspct,Own-child,Black,Male,0,0,40,United-States,0,0,0.0065941243
+38,Private,89814,HS-grad,9,Married-civ-spouse,Farming-fishing,Husband,White,Male,0,0,50,United-States,0,0,0.40972146
+28,Local-gov,336951,Assoc-acdm,12,Married-civ-spouse,Protective-serv,Husband,White,Male,0,0,40,United-States,1,1,0.6459115
+44,Private,160323,Some-college,10,Married-civ-spouse,Machine-op-inspct,Husband,Black,Male,7688,0,40,United-States,1,1,0.9959836
+18,,103497,Some-college,10,Never-married,,Own-child,White,Female,0,0,30,United-States,0,0,0.0012835267

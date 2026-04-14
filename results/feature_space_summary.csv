@@ -1,0 +1,2 @@
+total_transformed_features,confirmed_features,tentative_features,rejected_features,final_selected_features_used_for_model,feature_reduction_percentage,final_selection_strategy
+105,26,0,79,26,75.23809523809524,confirmed_only

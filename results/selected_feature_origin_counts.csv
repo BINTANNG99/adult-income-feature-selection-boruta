@@ -1,0 +1,13 @@
+original_feature,selected_encoded_feature_count
+education,5
+relationship,5
+marital-status,3
+occupation,3
+sex,2
+workclass,2
+age,1
+capital-gain,1
+capital-loss,1
+education-num,1
+fnlwgt,1
+hours-per-week,1

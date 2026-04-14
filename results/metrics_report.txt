@@ -1,0 +1,71 @@
+Feature Selection Experiment Report
+====================================================================================================
+
+Model            : XGBoost Full Features
+Dataset          : Validation Set
+Threshold        : 0.50
+Accuracy         : 0.834792
+Balanced Accuracy: 0.850263
+Precision        : 0.608466
+Recall           : 0.880102
+F1-Score         : 0.719499
+ROC-AUC          : 0.930684
+PR-AUC           : 0.836224
+Specificity      : 0.820425
+NPV              : 0.955713
+TN               : 4057
+FP               : 888
+FN               : 188
+TP               : 1380
+----------------------------------------------------------------------------------------------------
+Model            : XGBoost Boruta Selected Features
+Dataset          : Validation Set
+Threshold        : 0.50
+Accuracy         : 0.828497
+Balanced Accuracy: 0.845682
+Precision        : 0.597831
+Recall           : 0.878827
+F1-Score         : 0.711593
+ROC-AUC          : 0.928007
+PR-AUC           : 0.830590
+Specificity      : 0.812538
+NPV              : 0.954848
+TN               : 4018
+FP               : 927
+FN               : 190
+TP               : 1378
+----------------------------------------------------------------------------------------------------
+Model            : XGBoost Full Features
+Dataset          : External Test Set
+Threshold        : 0.50
+Accuracy         : 0.833180
+Balanced Accuracy: 0.842931
+Precision        : 0.602802
+Recall           : 0.861414
+F1-Score         : 0.709270
+ROC-AUC          : 0.926819
+PR-AUC           : 0.823395
+Specificity      : 0.824447
+NPV              : 0.950580
+TN               : 10252
+FP               : 2183
+FN               : 533
+TP               : 3313
+----------------------------------------------------------------------------------------------------
+Model            : XGBoost Boruta Selected Features
+Dataset          : External Test Set
+Threshold        : 0.50
+Accuracy         : 0.828143
+Balanced Accuracy: 0.842238
+Precision        : 0.592974
+Recall           : 0.868955
+F1-Score         : 0.704915
+ROC-AUC          : 0.924370
+PR-AUC           : 0.818730
+Specificity      : 0.815521
+NPV              : 0.952654
+TN               : 10141
+FP               : 2294
+FN               : 504
+TP               : 3342
+----------------------------------------------------------------------------------------------------
