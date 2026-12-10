@@ -1,0 +1,8 @@
+{
+    "selection_criterion": "highest_validation_roc_auc_then_f1_then_smaller_feature_count",
+    "best_model_name": "XGBoost Full Features",
+    "feature_count_map": {
+        "XGBoost Full Features": 105,
+        "XGBoost Boruta Selected Features": 26
+    }
+}

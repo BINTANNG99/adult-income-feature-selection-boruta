@@ -1,0 +1,33 @@
+{
+    "project_name": "adult-income-feature-selection-boruta",
+    "title": "Feature Selection for Adult Income Classification Using Boruta and XGBoost",
+    "data_split": {
+        "train_shape": [
+            26048,
+            14
+        ],
+        "validation_shape": [
+            6513,
+            14
+        ],
+        "external_test_shape": [
+            16281,
+            14
+        ]
+    },
+    "feature_space_summary": {
+        "total_transformed_features": 105,
+        "confirmed_features": 26,
+        "tentative_features": 0,
+        "rejected_features": 79,
+        "final_selected_features_used_for_model": 26,
+        "feature_reduction_percentage": 75.23809523809524,
+        "final_selection_strategy": "confirmed_only"
+    },
+    "best_model_name": "XGBoost Full Features",
+    "saved_model_paths": {
+        "xgb_full_features_bundle": "h:\\My Drive\\2. Kerja\\Portfolio\\project\\adult-income-feature-selection-boruta\\models\\xgb_full_features_bundle.joblib",
+        "xgb_boruta_selected_bundle": "h:\\My Drive\\2. Kerja\\Portfolio\\project\\adult-income-feature-selection-boruta\\models\\xgb_boruta_selected_bundle.joblib",
+        "best_model_bundle": "h:\\My Drive\\2. Kerja\\Portfolio\\project\\adult-income-feature-selection-boruta\\models\\best_model_bundle.joblib"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "total_transformed_features": 105,
+    "confirmed_features": 26,
+    "tentative_features": 0,
+    "rejected_features": 79,
+    "final_selected_features_used_for_model": 26,
+    "feature_reduction_percentage": 75.23809523809524,
+    "final_selection_strategy": "confirmed_only"
+}
